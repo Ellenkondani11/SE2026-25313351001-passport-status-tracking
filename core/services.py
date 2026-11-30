@@ -59,6 +59,40 @@ class AfricasTalkingGateway(NotificationGateway):
             return GatewayResult("failed", error=str(exc)[:500])
 
 
+class MeTicketGateway(NotificationGateway):
+    def send(self, notification):
+        if not settings.METICKET_API_KEY or not settings.METICKET_SENDER_ID:
+            return GatewayResult(
+                "failed",
+                error="MeTicket credentials or sender ID are not configured.",
+            )
+        payload = {
+            "to": notification.to,
+            "from": settings.METICKET_SENDER_ID,
+            "message": notification.body,
+        }
+        if settings.METICKET_CARRIER:
+            payload["carrier"] = settings.METICKET_CARRIER
+        headers = {
+            "Authorization": f"ApiKey {settings.METICKET_API_KEY}",
+            "Content-Type": "application/json",
+        }
+        url = f"{settings.METICKET_BASE_URL}/api/messaging/send"
+        try:
+            response = requests.post(url, headers=headers, json=payload, timeout=12)
+            response.raise_for_status()
+            data = response.json()
+            recipients = data.get("SMSMessageData", {}).get("Recipients", [])
+            recipient = recipients[0] if recipients else {}
+            status_value = recipient.get("statusCode", recipient.get("status", ""))
+            if status_value == 101 or str(status_value).lower() == "success":
+                return GatewayResult("sent", provider_ref=recipient.get("messageId", ""))
+            detail = recipient.get("status", "MeTicket did not accept the message")
+            return GatewayResult("failed", error=str(detail))
+        except (requests.RequestException, ValueError) as exc:
+            return GatewayResult("failed", error=str(exc)[:500])
+
+
 class SMTPGateway(NotificationGateway):
     def send(self, notification):
         try:
@@ -79,6 +113,8 @@ def get_gateway(channel="sms"):
         return SMTPGateway()
     if settings.PASTNS_SMS_GATEWAY == "africastalking":
         return AfricasTalkingGateway()
+    if settings.PASTNS_SMS_GATEWAY == "meticket":
+        return MeTicketGateway()
     return ConsoleGateway()
 
 

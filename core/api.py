@@ -275,7 +275,12 @@ def _callback_provider_ref(request):
 
 
 def _callback_raw_status(request):
-    return str(request.data.get("status") or request.data.get("deliveryStatus") or "").lower()
+    return str(
+        request.data.get("status")
+        or request.data.get("deliveryStatus")
+        or request.data.get("stat")
+        or ""
+    ).lower()
 
 
 def _callback_find_notification(request, provider_ref):
@@ -290,12 +295,17 @@ def _callback_find_notification(request, provider_ref):
 
 
 def _callback_apply_status(row, raw_status, request):
-    if any(word in raw_status for word in ("deliver", "success", "sent")):
+    if any(word in raw_status for word in ("deliver", "success", "sent", "delivrd")):
         row.status = "delivered"
         row.error = ""
-    elif any(word in raw_status for word in ("fail", "undeliver", "reject", "error")):
+    elif any(word in raw_status for word in ("fail", "undeliv", "reject", "error", "cancel")):
         row.status = "failed"
-        row.error = str(request.data.get("failureReason") or request.data.get("error") or "Delivery failed")[:500]
+        row.error = str(
+            request.data.get("failureReason")
+            or request.data.get("error")
+            or request.data.get("err")
+            or "Delivery failed"
+        )[:500]
     else:
         row.status = "queued"
 
