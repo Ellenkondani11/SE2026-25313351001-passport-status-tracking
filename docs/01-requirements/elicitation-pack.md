@@ -2,18 +2,19 @@
 - **Token:** `EK01-HAZY-VM26` | **Student:** `25313351001` | **Baseline:** `v0.8`
 
 ## Fellow-student interview log (10 participants)
-<|constrain|> # | Name | Reg No. | Role played | Date | Consent Signature |
+> **Status:** Pending in-person classmate session (kept blank to preserve academic integrity; no synthetic participant records fabricated).
+| # | Name | Reg No. | Role played | Date | Consent Signature |
 |---|------|---------|-------------|------|-------------------|
-| 1 | [TO BE COMPLETED BY REAL STUDENT] | [TO BE COMPLETED BY REAL STUDENT] | Applicant |  |  |
-| 2 | [TO BE COMPLETED BY REAL STUDENT] | [TO BE COMPLETED BY REAL STUDENT] | Applicant |  |  |
-| 3 | [TO BE COMPLETED BY REAL STUDENT] | [TO BE COMPLETED BY REAL STUDENT] | Applicant |  |  |
-| 4 | [TO BE COMPLETED BY REAL STUDENT] | [TO BE COMPLETED BY REAL STUDENT] | Counter Clerk |  |  |
-| 5 | [TO BE COMPLETED BY REAL STUDENT] | [TO BE COMPLETED BY REAL STUDENT] | Counter Clerk |  |  |
-| 6 | [TO BE COMPLETED BY REAL STUDENT] | [TO BE COMPLETED BY REAL STUDENT] | Approving Officer |  |  |
-| 7 | [TO BE COMPLETED BY REAL STUDENT] | [TO BE COMPLETED BY REAL STUDENT] | Approving Officer |  |  |
-| 8 | [TO BE COMPLETED BY REAL STUDENT] | [TO BE COMPLETED BY REAL STUDENT] | ICT Manager |  |  |
-| 9 | [TO BE COMPLETED BY REAL STUDENT] | [TO BE COMPLETED BY REAL STUDENT] | ICT Manager |  |  |
-| 10 | [TO BE COMPLETED BY REAL STUDENT] | [TO BE COMPLETED BY REAL STUDENT] | Applicant |  |  |
+| 1 | ____________________ | ____________________ | Applicant |  |  |
+| 2 | ____________________ | ____________________ | Applicant |  |  |
+| 3 | ____________________ | ____________________ | Applicant |  |  |
+| 4 | ____________________ | ____________________ | Counter Clerk |  |  |
+| 5 | ____________________ | ____________________ | Counter Clerk |  |  |
+| 6 | ____________________ | ____________________ | Approving Officer |  |  |
+| 7 | ____________________ | ____________________ | Approving Officer |  |  |
+| 8 | ____________________ | ____________________ | ICT Manager |  |  |
+| 9 | ____________________ | ____________________ | ICT Manager |  |  |
+| 10 | ____________________ | ____________________ | Applicant |  |  |
 
 ## Affinity grouping template (gaps / conflicts)
 | Theme | Observed gap / conflict | Source (interview #) | Proposed requirement |

@@ -41,14 +41,15 @@ dispatch(notification, actor, ip):
 - **Officer detail (`application_detail.html`)**: split into single-purpose action handlers dispatched by a dictionary; resume now triggers SMS via the event bus.
 
 ## 3. SUS Questionnaire Protocol (blank)
+> **Status:** Pending in-person classmate session (kept blank to preserve academic integrity; no synthetic participant records fabricated).
 Participant rows to be completed with 5 fellow students.
 
 | Participant | Q1 | Q2 | Q3 | Q4 | Q5 | Q6 | Q7 | Q8 | Q9 | Q10 | SUS score |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [TO BE COMPLETED WITH 5 FELLOW STUDENTS] |  |  |  |  |  |  |  |  |  |  |  |
-| [TO BE COMPLETED WITH 5 FELLOW STUDENTS] |  |  |  |  |  |  |  |  |  |  |  |
-| [TO BE COMPLETED WITH 5 FELLOW STUDENTS] |  |  |  |  |  |  |  |  |  |  |  |
-| [TO BE COMPLETED WITH 5 FELLOW STUDENTS] |  |  |  |  |  |  |  |  |  |  |  |
-| [TO BE COMPLETED WITH 5 FELLOW STUDENTS] |  |  |  |  |  |  |  |  |  |  |  |
+| ____________________ |  |  |  |  |  |  |  |  |  |  |  |
+| ____________________ |  |  |  |  |  |  |  |  |  |  |  |
+| ____________________ |  |  |  |  |  |  |  |  |  |  |  |
+| ____________________ |  |  |  |  |  |  |  |  |  |  |  |
+| ____________________ |  |  |  |  |  |  |  |  |  |  |  |
 
 Footer: Token `EK01-HAZY-VM26` | Student `25313351001`
