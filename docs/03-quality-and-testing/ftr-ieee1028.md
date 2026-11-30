@@ -7,9 +7,10 @@
 - **Artifact reviewed:** `core/views.py` (pre-refactor `v0.7-asbuilt` and post-refactor `v0.95`)
 
 ## 1. Review team
+> **Status:** Pending in-person classmate session (kept blank to preserve academic integrity; no synthetic participant records fabricated).
 - **Review leader:** Ellen Kondani (25313351001)
 - **Recorder:** Ellen Kondani (25313351001)
-- **Reviewers:** [TO BE COMPLETED WITH 5 FELLOW STUDENTS]
+- **Reviewers:** ____________________
 
 ## 2. Checklist
 - [x] Single responsibility per function
