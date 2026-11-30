@@ -30,3 +30,11 @@ services:
         value: "False"
       - key: PASTNS_SMS_GATEWAY
         value: "console"
+      - key: METICKET_BASE_URL
+        value: "https://smpp.meticketmw.com"
+      - key: METICKET_API_KEY
+        sync: false
+      - key: METICKET_SENDER_ID
+        sync: false
+      - key: METICKET_CARRIER
+        value: ""
